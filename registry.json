@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "topics": [
+    {"channel": "IA AL ALCANCE", "species": "tuatara", "scientific": "Sphenodon punctatus", "file": "ia-tuatara.mp4"},
+    {"channel": "Refugio en la Palabra", "theme": "Bartimeo", "file": "refugio-bartimeo.mp4"},
+    {"channel": "Anatomia del Engano", "theme": "tronido sinovial de los nudillos y especias albahaca laurel nuez moscada anis estrellado mostaza", "file": "anatomia-nudillos.mp4"}
+  ],
+  "avoid_next": ["tuatara", "sphenodon", "bartimeo", "nudillos", "sinovial", "albahaca", "laurel", "nuez moscada", "anis estrellado", "mostaza"]
+}
